@@ -1,8 +1,14 @@
 # Reallocating a detector's output budget is positional
 
-Code and derived results for the manuscript *Reallocating a detector's output budget is
-positional: it replaces the worst image, and only when that image is quota-limited*
-by Yuxuan Xia and Ziming Zeng, Shenzhen Polytechnic University.
+> **Published:** Xia, Y.; Zeng, Z. Fixed-Budget Reallocation in YOLO Detection: An Oracle
+> Diagnostic of Worst-Image Recall. *J. Imaging* **2026**, *12*, 607.
+> <https://doi.org/10.3390/jimaging12120607>
+
+Code and derived results for the published article *Fixed-Budget Reallocation in YOLO
+Detection: An Oracle Diagnostic of Worst-Image Recall* by Yuxuan Xia and Ziming Zeng,
+Shenzhen Polytechnic University. The working title used during submission and review was
+*Reallocating a detector's output budget is positional: it replaces the worst image, and
+only when that image is quota-limited*.
 
 ## What the study measures
 
@@ -93,7 +99,37 @@ Primary metric: worst-image recall, the minimum over images of the per-image rec
 
 ## Citation
 
-Please cite the manuscript. A DOI will be added once the paper is published.
+Xia, Y.; Zeng, Z. Fixed-Budget Reallocation in YOLO Detection: An Oracle Diagnostic of
+Worst-Image Recall. *J. Imaging* **2026**, *12*, 607.
+<https://doi.org/10.3390/jimaging12120607>
+
+BibTeX:
+
+    @article{xia2026fixedbudget,
+      author  = {Xia, Yuxuan and Zeng, Ziming},
+      title   = {Fixed-Budget Reallocation in {YOLO} Detection: An Oracle Diagnostic of
+                 Worst-Image Recall},
+      journal = {Journal of Imaging},
+      year    = {2026},
+      volume  = {12},
+      number  = {12},
+      pages   = {607},
+      doi     = {10.3390/jimaging12120607}
+    }
+
+## Data availability
+
+The article is published under the DOI above. What this repository archives, and what it
+does not, follows the Data Availability Statement of the published article:
+
+- `corrected-matcher/` holds the corrected matcher and the six corrected TP-prefix
+  records, under CC BY-NC-SA 3.0 (see `corrected-matcher/DATA-LICENSE.md`).
+- `src/eval/budget_scan.py` holds the earlier-matcher pipeline used before the major
+  revision and is retained as the historical version only.
+- The datasets (VisDrone2019-DET, COCO 2017, CrowdHuman) are not redistributed here and
+  remain under their own licences.
+- Raw per-image predictions and the corrected test-dev predictions are available from the
+  corresponding author on reasonable request.
 
 ## Licence
 
